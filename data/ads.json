@@ -1,5 +1,102 @@
 {
   "schema_version": "1.0",
   "updated_at": "2026-12-31T00:00:00Z",
-  "ads": []
+  "ads": [
+    {
+      "id": "ad-001",
+      "title": "Website Growth",
+      "description": "Tools and ideas to grow your online presence.",
+      "image_url": "https://raw.githubusercontent.com/mahdis84/universal-ad-network/main/images/ad-001-website-growth.svg",
+      "target_url": "https://example.com/?uan_demo=ad-001",
+      "category": "technology",
+      "tags": [
+        "website",
+        "growth"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "start_at": null,
+      "end_at": null
+    },
+    {
+      "id": "ad-002",
+      "title": "Special Offer",
+      "description": "A sample promotion banner for testing ad layouts and clicks.",
+      "image_url": "https://raw.githubusercontent.com/mahdis84/universal-ad-network/main/images/ad-002-special-offer.svg",
+      "target_url": "https://example.com/?uan_demo=ad-002",
+      "category": "shopping",
+      "tags": [
+        "offer",
+        "shopping"
+      ],
+      "enabled": true,
+      "priority": 8,
+      "start_at": null,
+      "end_at": null
+    },
+    {
+      "id": "ad-003",
+      "title": "Work Smarter",
+      "description": "Plan your day and focus on what matters.",
+      "image_url": "https://raw.githubusercontent.com/mahdis84/universal-ad-network/main/images/ad-003-productivity.svg",
+      "target_url": "https://example.com/?uan_demo=ad-003",
+      "category": "software",
+      "tags": [
+        "productivity",
+        "app"
+      ],
+      "enabled": true,
+      "priority": 9,
+      "start_at": null,
+      "end_at": null
+    },
+    {
+      "id": "ad-004",
+      "title": "Stay Safe Online",
+      "description": "Explore tools for a safer digital life.",
+      "image_url": "https://raw.githubusercontent.com/mahdis84/universal-ad-network/main/images/ad-004-online-safety.svg",
+      "target_url": "https://example.com/?uan_demo=ad-004",
+      "category": "technology",
+      "tags": [
+        "security",
+        "privacy"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "start_at": null,
+      "end_at": null
+    },
+    {
+      "id": "ad-005",
+      "title": "Explore the World",
+      "description": "Find inspiration for your next journey.",
+      "image_url": "https://raw.githubusercontent.com/mahdis84/universal-ad-network/main/images/ad-005-travel.svg",
+      "target_url": "https://example.com/?uan_demo=ad-005",
+      "category": "travel",
+      "tags": [
+        "travel",
+        "discovery"
+      ],
+      "enabled": true,
+      "priority": 6,
+      "start_at": null,
+      "end_at": null
+    },
+    {
+      "id": "ad-006",
+      "title": "Join Our Newsletter",
+      "description": "Get updates and ideas in your inbox.",
+      "image_url": "https://raw.githubusercontent.com/mahdis84/universal-ad-network/main/images/ad-006-newsletter.svg",
+      "target_url": "https://example.com/?uan_demo=ad-006",
+      "category": "media",
+      "tags": [
+        "newsletter",
+        "updates"
+      ],
+      "enabled": true,
+      "priority": 5,
+      "start_at": null,
+      "end_at": null
+    }
+  ]
 }
